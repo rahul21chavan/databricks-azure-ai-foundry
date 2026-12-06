@@ -1,5 +1,7 @@
 # Databricks + Azure AI Foundry Integration
 
+[![tests](https://github.com/rahul21chavan/databricks-azure-ai-foundry/actions/workflows/tests.yml/badge.svg)](https://github.com/rahul21chavan/databricks-azure-ai-foundry/actions/workflows/tests.yml)
+
 A production-ready template for integrating Databricks Jobs with Azure AI Foundry Agents and Thread-based conversations.
 
 ## 🏗️ Architecture Overview
