@@ -45,7 +45,7 @@ A production-ready template for integrating Databricks Jobs with Azure AI Foundr
 ## 📋 Directory Structure
 
 ```
-databricks-azure-ai-foundry-integration/
+databricks-azure-ai-foundry/
 ├── config/
 │   └── config.py                          # Configuration management
 ├── src/
@@ -75,8 +75,8 @@ databricks-azure-ai-foundry-integration/
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/databricks-azure-ai-foundry-integration.git
-cd databricks-azure-ai-foundry-integration
+git clone https://github.com/rahul21chavan/databricks-azure-ai-foundry.git
+cd databricks-azure-ai-foundry
 
 # Install dependencies
 pip install -r requirements.txt
